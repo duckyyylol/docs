@@ -32,11 +32,11 @@ At this point, you should have communication with Ducky and she should guide you
                 This change is harmful to the community building apps with Spotify for many reasons. The most glaring of them are:
                 - Developers now have to be a Spotify Premium subscriber to experiment with the Spotify API.
                 - Any given Developer is limited to a single application, an arbitrary limitation that hinders experimentation.
-                - Any given application in "development mode" (unapproved) is limited to 5 total users, including the developer themself (people who can log in using it) 
+                - Any given application in "development mode" (unapproved) is limited to 5 total users, including the developer themself (people who can log in using it)
                 - A developer who wishes to exceed the new limits must be "approved," which involves being an established company/enterprise building a Spotify integration.
                   - The approval process is not intended for hobbyists/personal projects in any way, per Spotify's own words.
 
-                Spotify has essentially killed any ounce of developer trust they had left. These changes follow the quiet disabling of app creation and subsequent ignoring of developers who raised concerns about it. Building an app on Spotify now requires giving money to Spotify or being a large business, all while Spotify is actively exploiting and diminishing creators.     
+                Spotify has essentially killed any ounce of developer trust they had left. These changes follow the quiet disabling of app creation and subsequent ignoring of developers who raised concerns about it. Building an app on Spotify now requires giving money to Spotify or being a large business, all while Spotify is actively exploiting and diminishing creators.
 
                 ###### If you so please, let Spotify know how this change hurts the developer community on [this thread](https://community.spotify.com/t5/Spotify-for-Developers/February-2026-Spotify-for-Developers-update-thread/m-p/7330564)
             </Expandable>
@@ -50,14 +50,14 @@ At this point, you should have communication with Ducky and she should guide you
         </ParamField>
 
         <ParamField body="App Description" required>
-            A concise description of what the app does. 
+            A concise description of what the app does.
 
             ```
             Displays currently playing song + queue management
             ```
         </ParamField>
 
-        <ParamField body="Redirect URI" post={["https://<you>.spoofify.live/auth"]} required>
+        <ParamField body="Redirect URI" post={["https://{you}.spoofify.live/auth"]} required>
             The URL that Spotify will redirect you to after logging in.
         </ParamField>
 
@@ -94,7 +94,7 @@ At this point, you should have communication with Ducky and she should guide you
 <Expandable title="Steps to set up the Twitch Bot">
     <Steps>
         <Step stepNumber="0">
-            <Badge color="yellow">OPTIONAL</Badge> **Create the Bot Account**
+            <Badge color="warning">OPTIONAL</Badge> **Create the Bot Account**
 
             <Note>
                 You should have prior communication from Ducky, and you should know whether or not you need this step. If not, please touch base before continuing.
@@ -122,7 +122,7 @@ At this point, you should have communication with Ducky and she should guide you
         </Step>
 
         <Step stepNumber="3">
-            <Badge color="yellow">OPTIONAL</Badge> **Mod or VIP the Bot**
+            <Badge color="warning">OPTIONAL</Badge> **Mod or VIP the Bot**
 
             In order to prevent being caught by spam filters, the Spoofify bot will prepend a string of 3 random numbers to each message. `[123]`
 

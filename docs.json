@@ -1,6 +1,7 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "theme": "linden",
+  "theme": "aspen",
+  "version": 2,
   "name": "Ducky Docs",
   "colors": {
     "primary": "#663a09",
@@ -8,7 +9,8 @@
     "dark": "#663a09"
   },
   "fonts": {
-    "family": "Fira Code"
+    "family": "Fira Code",
+    "weight": 600
   },
   "api": {
     "mdx": {
@@ -31,62 +33,21 @@
   },
   "favicon": "/favicon.png",
   "navigation": {
+    "directory": "card",
     "products": [
       {
-        "product": "Docs Home",
-        "root": "/",
+        "product": "Home",
         "icon": "home",
-        "groups": [
-          {
-            "group": "🦆 Home",
-            "root": "index",
-            "pages": ["index"]
-          },
-          {
-            "group": "Minecraft Mods",
-            "icon": "cube",
-            "pages": [
-              {
-                "group": "Create: Jukebox Display",
-                "root": "mods/createjukeboxdisplay",
-                "icon": "compact-disc"
-              },
-              {
-                "group": "Dye Blocks",
-                "root": "mods/dyeblocks",
-                "icon": "palette"
-              }
-            ]
-          },
-          {
-            "group": "Open Source Projects",
-            "icon": "code-branch",
-            "pages": [
-              {
-                "group": "Ducky Radio",
-                "root": "projects/ducky_radio",
-                "icon": "radio"
-              },
-              {
-                "group": "Spoofify",
-                "root": "projects/spoofify",
-                "icon": "spotify"
-              }
-            ]
-          }
-        ]
+        "pages": ["/"]
       },
       {
         "product": "Minecraft Mods",
-        "root": "mods",
         "icon": "cube",
-        "groups": [
+        "color": { "dark": "#26BD6C" },
+        "tabs": [
           {
-            "directory": "accordion",
-            "group": "Create: Jukebox Display",
+            "tab": "Create: Jukebox Display",
             "icon": "compact-disc",
-            "root": "mods/createjukeboxdisplay/installation",
-            "expanded": true,
             "pages": [
               "mods/createjukeboxdisplay/installation",
               "mods/createjukeboxdisplay/creating_displays",
@@ -96,43 +57,37 @@
             ]
           },
           {
-            "directory": "accordion",
-            "group": "Dye Blocks",
+            "tab": "Dye Blocks",
             "icon": "palette",
-            "root": "mods/dyeblocks/installation",
-            "expanded": false,
             "pages": [
               "mods/dyeblocks/installation",
               "mods/dyeblocks/source_code",
               "mods/dyeblocks/changelog"
             ]
-          },
-          {
-            "group": "🦆 Back Home",
-            "root": "index",
-            "pages": ["index"]
           }
         ]
       },
       {
         "product": "Ducky Radio",
-        "icon": "radio",
-        "root": "projects/ducky_radio",
-        "groups": [
+        "icon": "compact-disc",
+        "color": { "dark": "#FFFF76", "light": "#b7b712" },
+        "anchors": [
           {
-            "group": "Getting Started",
-            "root": "projects/ducky_radio/introduction",
+            "anchor": "Getting Started",
             "icon": "hand-wave",
-            "pages": [
-              "projects/ducky_radio/introduction",
-              "projects/ducky_radio/installation"
+            "groups": [
+              {
+                "group": "Getting Started",
+                "pages": [
+                  "projects/ducky_radio/introduction",
+                  "projects/ducky_radio/installation"
+                ]
+              }
             ]
           },
           {
-            "group": "Browser Overlays",
-            "root": "projects/ducky_radio/overlays",
+            "anchor": "Browser Overlays",
             "icon": "eye",
-            "directory": "card",
             "pages": [
               "projects/ducky_radio/overlays/now_playing_card",
               "projects/ducky_radio/overlays/cover_art",
@@ -142,10 +97,8 @@
             ]
           },
           {
-            "group": "API Reference",
-            "root": "projects/ducky_radio/Api_Reference",
+            "anchor": "API Reference",
             "icon": "globe",
-            "directory": "card",
             "pages": [
               "projects/ducky_radio/Api_Reference/introduction",
               {
@@ -184,36 +137,37 @@
                 ]
               }
             ]
-          },
-          {
-            "group": "🦆 Back Home",
-            "root": "index",
-
-            "pages": ["index"]
           }
         ]
       },
       {
         "product": "Spoofify",
         "icon": "spotify",
-        "root": "projects/spoofify",
-        "groups": [
+        "color": { "dark": "#BC912B" },
+        "anchors": [
           {
-            "group": "Getting Started",
-            "root": "projects/spoofify/introduction",
+            "anchor": "Getting Started",
             "icon": "hand-wave",
             "pages": [
               "projects/spoofify/introduction",
               {
                 "group": "Ducky-Hosted",
                 "icon": "duck",
+                "expanded": true,
                 "root": "projects/spoofify/ducky_hosted/starter_guide",
                 "pages": ["projects/spoofify/ducky_hosted/starter_guide"]
+              },
+              {
+                "group": "Self-Hosted",
+                "icon": "code",
+                "expanded": true,
+                "root": "projects/spoofify/self_hosted/installation",
+                "pages": ["projects/spoofify/self_hosted/installation"]
               }
             ]
           },
           {
-            "group": "User Guides",
+            "anchor": "User Guides",
             "icon": "book-open",
             "pages": [
               "projects/spoofify/guides/importing_themes",
@@ -221,17 +175,13 @@
             ]
           },
           {
-            "group": "Browser Overlays",
-            "root": "projects/spoofify/overlays",
+            "anchor": "Browser Overlays",
             "icon": "eye",
-            "directory": "card",
             "pages": ["projects/spoofify/overlays/now_playing_card"]
           },
           {
-            "group": "API Reference",
-            "root": "projects/spoofify/Api_Reference",
+            "anchor": "API Reference",
             "icon": "globe",
-            "directory": "card",
             "pages": [
               "projects/spoofify/Api_Reference/introduction",
               {
@@ -256,12 +206,6 @@
                 ]
               }
             ]
-          },
-          {
-            "group": "🦆 Back Home",
-            "root": "index",
-
-            "pages": ["index"]
           }
         ]
       }
@@ -276,12 +220,16 @@
       "website": "https://ducky.wiki",
       "github": "https://ducky.wiki/travel/github",
       "bluesky": "https://ducky.wiki/travel/bluesky",
-      "discord": "https://ducky.wiki/travel/discord",
-      "youtube": "https://ducky.wiki/travel/youtube"
+      "discord": "https://ducky.wiki/travel/discord"
     }
   },
   "contextual": {
-    "options": ["view", "copy"],
-    "display": "header"
+    "options": ["copy", "view", "vscode", {
+      "icon": "github",
+      "title": "Report Issue",
+      "description": "Report an issue with this page on GitHub",
+      "href": "https://github.com/duckyyylol/docs/issues"
+    }],
+    "display": "toc"
   }
 }
