@@ -121,6 +121,7 @@
                   "projects/ducky_radio/Api_Reference/endpoint/get/lastfm/playback_status"
                 ]
               },
+
               {
                 "group": "Types",
                 "icon": "brackets-curly",
@@ -208,6 +209,14 @@
             ]
           }
         ]
+      },
+      {
+        "product": "More Projects",
+        "icon": "code",
+        "color": {"dark": "#2e7db2"},
+        "pages": [
+          "/projects"
+        ]
       }
     ]
   },
@@ -217,10 +226,10 @@
   },
   "footer": {
     "socials": {
-      "website": "https://ducky.wiki",
       "github": "https://ducky.wiki/travel/github",
+      "discord": "https://ducky.wiki/travel/discord",
       "bluesky": "https://ducky.wiki/travel/bluesky",
-      "discord": "https://ducky.wiki/travel/discord"
+      "website": "https://ducky.wiki"
     }
   },
   "contextual": {
